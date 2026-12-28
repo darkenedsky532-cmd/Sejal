@@ -1,0 +1,6 @@
+{
+  "name": "Lumina ASCII Portrait",
+  "description": "An interactive, animated ASCII art portrait that swirls into focus from pure darkness and zooms into the eyes, with copyable ASCII code and standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
